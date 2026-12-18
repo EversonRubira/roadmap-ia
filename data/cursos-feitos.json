@@ -21,6 +21,68 @@
         "llm-integration"
       ],
       "source": "roadmap antigo e perfil (concluído em mai/2026)"
+    },
+    {
+      "id": "ea-2-1",
+      "title": "Claude e Python: desenvolva assistentes com a API da Anthropic",
+      "provider": "Alura",
+      "completed": "2026-06",
+      "competencies": [
+        "llm-integration"
+      ],
+      "source": "Alura, lista Meus Cursos e Certificados (última interação)"
+    },
+    {
+      "id": "ea-1-2",
+      "title": "LangChain e Python: criando ferramentas com a LLM OpenAI",
+      "provider": "Alura",
+      "completed": "2026-09",
+      "competencies": [
+        "llm-integration"
+      ],
+      "source": "Alura, lista Meus Cursos e Certificados (última interação)"
+    },
+    {
+      "id": "ea-3-1",
+      "title": "LangChain: Técnicas Avançadas de RAG",
+      "provider": "Alura",
+      "completed": "2026-10",
+      "competencies": [
+        "retrieval-rag"
+      ],
+      "source": "Alura, lista Meus Cursos e Certificados (última interação)"
+    },
+    {
+      "id": "ea-4-1",
+      "title": "LangGraph: Orquestrando agentes e multiagentes",
+      "provider": "Alura",
+      "completed": "2026-11",
+      "competencies": [
+        "agents-workflows"
+      ],
+      "source": "Alura, lista Meus Cursos e Certificados (última interação)"
+    },
+    {
+      "id": "ea-3-2",
+      "title": "Arquiteturas RAG com LLMs: embeddings, busca semântica e criação de agentes com LangChain",
+      "provider": "Alura",
+      "completed": "2026-12",
+      "competencies": [
+        "retrieval-rag"
+      ],
+      "source": "Alura, lista Meus Cursos e Certificados (última interação)"
+    },
+    {
+      "id": "ea-5-1",
+      "title": "Desenvolvimento assistido por IA: prompts, harness e MCP na prática",
+      "provider": "Alura",
+      "completed": "2026-12",
+      "competencies": [
+        "prompt-context-engineering",
+        "tool-use-mcp",
+        "ai-native-engineering"
+      ],
+      "source": "Alura, lista Meus Cursos e Certificados (última interação)"
     }
   ]
 }

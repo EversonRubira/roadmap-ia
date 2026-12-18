@@ -33,7 +33,7 @@ test("prompt: idioma pedido, níveis reais e aviso de que não vê repositórios
   const pt = buildMessages(ctx("pt-PT")); const en = buildMessages(ctx("en-GB"));
   assert.match(pt[0].content, /European Portuguese/); assert.match(en[0].content, /British English/);
   assert.match(pt[0].content, /do NOT see the person's code repositories/);
-  assert.match(pt[1].content, /retrieval-rag \(Retrieval e RAG\): nível 0\/3/);
+  assert.match(pt[1].content, /retrieval-rag \(Retrieval e RAG\): nível 1\/3/);
   assert.match(en[1].content, /retrieval-rag \(Retrieval & RAG\)/);
   assert.match(pt[1].content, /LangChain/);
 });

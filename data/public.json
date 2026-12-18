@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-17",
+  "updated": "2026-12-18",
   "focus": "retrieval-rag",
   "path": [
     "llm-integration",
@@ -157,20 +157,5 @@
       "repo": "https://github.com/EversonRubira/TrackCargo/tree/main/docs/ai-test-triage"
     }
   ],
-  "next": [
-    {
-      "id": "tool-use-mcp",
-      "name": {
-        "pt": "Tool Use e MCP",
-        "en": "Tool Use & MCP"
-      }
-    },
-    {
-      "id": "agents-workflows",
-      "name": {
-        "pt": "Agentes e Fluxos de Trabalho",
-        "en": "Agents & Workflows"
-      }
-    }
-  ]
+  "next": []
 }

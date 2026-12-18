@@ -1,7 +1,7 @@
 {
-  "date": "2026-11-17",
-  "previous": null,
-  "status": "approved",
+  "date": "2026-12-18",
+  "previous": "2026-11-17",
+  "status": "draft",
   "objective": {
     "pt": "AI Application Engineer",
     "en": "AI Application Engineer"
@@ -9,12 +9,12 @@
   "focus": {
     "competency": "retrieval-rag",
     "why": {
-      "pt": "Há evidências fortes de integração com LLMs, structured outputs, safety e evals, mas nenhuma evidência autorizada de retrieval semântico ou RAG. Retrieval pode depois servir de tool para agentes e MCP, e o contrário não acontece. É uma competência central para AI Application Engineer.",
-      "en": "There is strong evidence of LLM integration, structured outputs, safety and evals, but no authorised evidence of semantic retrieval or RAG. Retrieval can later serve as a tool for agents and MCP, but not the other way round. It is a core skill for an AI Application Engineer."
+      "pt": "Há evidências fortes de integração com LLMs, structured outputs, safety e evals. Em retrieval existe agora base de conhecimento (dois cursos concluídos), mas nenhuma implementação autorizada. Retrieval pode depois servir de tool para agentes e MCP, e o contrário não acontece. É uma competência central para AI Application Engineer.",
+      "en": "There is strong evidence of LLM integration, structured outputs, safety and evals. In retrieval there is now a knowledge base (two completed courses) but no authorised implementation. Retrieval can later serve as a tool for agents and MCP, but not the other way round. It is a core skill for an AI Application Engineer."
     },
     "why_not_others": {
-      "pt": "Tool Use & MCP e Agents & Workflows também estão em 0, mas já têm curso em curso ou planeado: aprender primeiro é a ação certa e já consta do teu roadmap. Para RAG o conhecimento base existe, falta aplicar.",
-      "en": "Tool Use & MCP and Agents & Workflows are also at 0, but they already have a course in progress or planned: learning first is the right action and it is already on your roadmap. For RAG the base knowledge exists, what is missing is applying it."
+      "pt": "Tool Use & MCP e Agents & Workflows subiram a nível 1 com cursos concluídos, e continuam sem implementação. Para RAG o conhecimento base existe, falta aplicar, e é a competência que as outras podem usar.",
+      "en": "Tool Use & MCP and Agents & Workflows rose to level 1 through completed courses and still lack an implementation. For RAG the base knowledge exists, what is missing is applying it, and the other two can build on it."
     },
     "action": {
       "type": "APLICAR",
@@ -129,32 +129,63 @@
     },
     {
       "id": "retrieval-rag",
-      "level": 0,
+      "level": 1,
       "confidence": "medium",
-      "evidence": [],
+      "evidence": [
+        {
+          "location": "Alura · Arquiteturas RAG com LLMs (concluído em dez/2026)",
+          "note": {
+            "pt": "Curso concluído: embeddings, busca semântica, chunking, vector stores (FAISS, ChromaDB), re-rank e agente RAG com LangChain.",
+            "en": "Completed course: embeddings, semantic search, chunking, vector stores (FAISS, ChromaDB), re-rank and a RAG agent with LangChain."
+          }
+        },
+        {
+          "location": "Alura · LangChain: Técnicas Avançadas de RAG (concluído em out/2026)",
+          "note": {
+            "pt": "Curso concluído sobre técnicas avançadas de RAG com LangChain.",
+            "en": "Completed course on advanced RAG techniques with LangChain."
+          }
+        }
+      ],
       "gap": {
-        "pt": "Evidência insuficiente: não há retrieval semântico nem RAG nos repositórios autorizados. O retriever do TrackCargo é um mapa determinístico de documentos. Ausência de evidência não significa ausência de conhecimento.",
-        "en": "Insufficient evidence: there is no semantic retrieval or RAG in the authorised repositories. The TrackCargo retriever is a deterministic document map. Absence of evidence does not mean absence of knowledge."
+        "pt": "Nível 1 vem de cursos concluídos. Para o nível 2 falta implementação real: não há retrieval semântico nem RAG nos repositórios autorizados (o retriever do TrackCargo é um mapa determinístico de documentos).",
+        "en": "Level 1 comes from completed courses. Level 2 needs a real implementation: there is no semantic retrieval or RAG in the authorised repositories (the TrackCargo retriever is a deterministic document map)."
       }
     },
     {
       "id": "tool-use-mcp",
-      "level": 0,
+      "level": 1,
       "confidence": "medium",
-      "evidence": [],
+      "evidence": [
+        {
+          "location": "Alura · Desenvolvimento assistido por IA: prompts, harness e MCP na prática (concluído em dez/2026)",
+          "note": {
+            "pt": "Curso concluído: MCP Server e MCP Client com autenticação, Skills e Hooks.",
+            "en": "Completed course: MCP Server and MCP Client with authentication, Skills and Hooks."
+          }
+        }
+      ],
       "gap": {
-        "pt": "Evidência insuficiente: não há tool chamada por um modelo nem servidor MCP nos repositórios autorizados. O TrackCargo não dá tools ao modelo, por decisão de segurança.",
-        "en": "Insufficient evidence: there is no model-called tool or MCP server in the authorised repositories. TrackCargo gives the model no tools, by security decision."
+        "pt": "Nível 1 vem de um curso concluído. Para o nível 2 falta uma tool chamada por um modelo, ou um servidor MCP, num fluxo de projeto real. O TrackCargo não dá tools ao modelo, por decisão de segurança.",
+        "en": "Level 1 comes from a completed course. Level 2 needs a model-called tool, or an MCP server, in a real project flow. TrackCargo gives the model no tools, by security decision."
       }
     },
     {
       "id": "agents-workflows",
-      "level": 0,
+      "level": 1,
       "confidence": "low",
-      "evidence": [],
+      "evidence": [
+        {
+          "location": "Alura · LangGraph: Orquestrando agentes e multiagentes (concluído em nov/2026)",
+          "note": {
+            "pt": "Curso concluído sobre orquestração de agentes e multiagentes com LangGraph.",
+            "en": "Completed course on orchestrating agents and multi-agent systems with LangGraph."
+          }
+        }
+      ],
       "gap": {
-        "pt": "Evidência insuficiente: não encontrei workflow com mais de um passo de LLM nos repositórios lidos. Confiança baixa porque não li todo o código do Fit-Analizer.",
-        "en": "Insufficient evidence: I found no workflow with more than one LLM step in the repositories read. Low confidence because I did not read all of the Fit-Analizer code."
+        "pt": "Nível 1 vem de um curso concluído. Para o nível 2 falta um workflow com mais de um passo de LLM num projeto real. Confiança baixa porque não li todo o código do Fit-Analizer.",
+        "en": "Level 1 comes from a completed course. Level 2 needs a workflow with more than one LLM step in a real project. Low confidence because I did not read all of the Fit-Analizer code."
       }
     },
     {
